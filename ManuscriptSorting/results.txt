@@ -1,0 +1,134 @@
+========================================
+Manuscript Sorting Problem - Results
+========================================
+Start State:
+1 2 3
+B 4 6
+7 5 8
+
+Goal State:
+1 2 3
+4 5 6
+7 8 B
+========================================
+
+Algorithm: BFS
+Heuristic: None
+Success: Yes
+Path: RIGHT -> DOWN -> RIGHT
+Path Cost: 3
+States Explored: 17
+Time: 0.001235 seconds
+----------------------------------------
+
+Algorithm: DFS
+Heuristic: None
+Success: Yes
+Path: UP -> RIGHT -> DOWN -> DOWN -> LEFT -> UP -> UP -> RIGHT -> DOWN -> DOWN -> LEFT -> UP -> UP -> RIGHT -> DOWN -> DOWN -> LEFT -> UP -> UP -> RIGHT -> DOWN -> DOWN -> LEFT -> UP -> UP -> RIGHT -> DOWN -> DOWN -> RIGHT -> UP -> UP -> LEFT -> LEFT -> DOWN -> DOWN -> RIGHT -> UP -> LEFT -> UP -> RIGHT -> DOWN -> DOWN -> LEFT -> UP -> RIGHT -> UP -> RIGHT -> DOWN -> DOWN
+Path Cost: 49
+States Explored: 40168
+Time: 0.549734 seconds
+----------------------------------------
+
+Algorithm: Greedy BFS
+Heuristic: None
+Success: Yes
+Path: RIGHT -> DOWN -> RIGHT
+Path Cost: 3
+States Explored: 17
+Time: 0.000395 seconds
+----------------------------------------
+
+Algorithm: Greedy BFS
+Heuristic: h1
+Success: Yes
+Path: RIGHT -> DOWN -> RIGHT
+Path Cost: 3
+States Explored: 4
+Time: 0.000126 seconds
+----------------------------------------
+
+Algorithm: Greedy BFS
+Heuristic: h2
+Success: Yes
+Path: RIGHT -> DOWN -> RIGHT
+Path Cost: 3
+States Explored: 4
+Time: 0.000180 seconds
+----------------------------------------
+
+Algorithm: A*
+Heuristic: h1
+Success: Yes
+Path: RIGHT -> DOWN -> RIGHT
+Path Cost: 3
+States Explored: 4
+Time: 0.000155 seconds
+----------------------------------------
+
+Algorithm: A*
+Heuristic: h2
+Success: Yes
+Path: RIGHT -> DOWN -> RIGHT
+Path Cost: 3
+States Explored: 4
+Time: 0.000177 seconds
+----------------------------------------
+
+Algorithm: IDA*
+Heuristic: h1
+Success: Yes
+Path: RIGHT -> DOWN -> RIGHT
+Path Cost: 3
+States Explored: 8
+Time: 0.000127 seconds
+----------------------------------------
+
+Algorithm: IDA*
+Heuristic: h2
+Success: Yes
+Path: RIGHT -> DOWN -> RIGHT
+Path Cost: 3
+States Explored: 8
+Time: 0.000161 seconds
+----------------------------------------
+
+Algorithm: Simulated Annealing
+Heuristic: Temperature
+Success: No
+States Explored: 226
+Time: 0.005271 seconds
+----------------------------------------
+
+============================================================
+PERFORMANCE SUMMARY
+============================================================
+
+Algorithm                 Heuristic       Success    Path Cost       States Explored      Time                
+----------------------------------------------------------------------------------------------------
+BFS                       None            Yes        3               17                   0.00124             
+DFS                       None            Yes        49              40168                0.54973             
+Greedy BFS                None            Yes        3               17                   0.0004              
+Greedy BFS                h1              Yes        3               4                    0.00013             
+Greedy BFS                h2              Yes        3               4                    0.00018             
+A*                        h1              Yes        3               4                    0.00015             
+A*                        h2              Yes        3               4                    0.00018             
+IDA*                      h1              Yes        3               8                    0.00013             
+IDA*                      h2              Yes        3               8                    0.00016             
+Simulated Annealing       Temperature     No         N/A             226                  0.00527             
+====================================================================================================
+
+   Algorithm: Minimax
+   Best move: RIGHT
+   Utility value: -3
+   Nodes evaluated: 98
+   Time: 0.001230 sec
+----------------------------------------
+
+   Algorithm: Alpha-Beta Pruning
+   Best move: RIGHT
+   Utility value: -3
+   Nodes evaluated: 98
+   Time: 0.001230 sec
+----------------------------------------
+   Efficiency gain from pruning: 11.22%

@@ -1,0 +1,6 @@
+Variables: {Slot1, Slot2, Slot3, Slot4}
+Domain (Bots): {A, B, C}
+Constraints:
+1. No Back-to-Back: A bot cannot work two consecutive slots
+2. Maintenance Break: Bot C cannot work in Slot 4
+3. Minimum Coverage: Every bot must be used at least once

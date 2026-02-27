@@ -1,0 +1,33 @@
+SECURITY BOT SCHEDULING - CSP SOLUTION
+======================================================================
+
+Problem Setup:
+Variables: Slot1, Slot2, Slot3, Slot4
+Bots Available: A, B, C
+
+Constraints:
+1. No Back-to-Back: Bot cannot work consecutive slots
+2. Maintenance: Bot C cannot work Slot 4
+3. Coverage: All bots must be used at least once
+
+----------------------------------------------------------------------
+STATUS: Solution Found ✓
+
+Final Schedule:
+  Slot1: Bot C
+  Slot2: Bot A
+  Slot3: Bot B
+  Slot4: Bot A
+
+Constraint Verification:
+  No Back-to-Back: PASS ✓
+  Bot C Maintenance: PASS ✓
+  Minimum Coverage: PASS ✓
+
+----------------------------------------------------------------------
+Performance Metrics:
+  Algorithm: Backtracking with MRV + Forward Checking
+  Assignments Tried: 5
+  Backtracks: 1
+  Inferences: 5
+  Time: 0.000158 seconds
